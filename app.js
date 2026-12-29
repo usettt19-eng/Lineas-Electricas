@@ -168,7 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 3. Filtrado de categorías de productos (Sección 4)
   const filterChips = document.querySelectorAll('.filter-chip');
-  const productCards = document.querySelectorAll('.product-card');
+  const productCards = document.querySelectorAll('#productsGrid .product-card');
 
   filterChips.forEach((chip) => {
     chip.addEventListener('click', () => {

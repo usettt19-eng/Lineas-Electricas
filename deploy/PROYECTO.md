@@ -40,6 +40,7 @@ la lista de administradores (`is_admin()`) y los permisos por columna.
   con validación de extensión, tamaño, cantidad y firma real del archivo.
 - Plantilla descargable de lista de materiales: `plantilla-materiales.xlsx`.
 - Barra “Incluir en cotización”, enlaces de WhatsApp enlazados al número configurado en Admin.
+- Sección **Otros productos relacionados** (`#otros-productos`, debajo del catálogo; no la afectan los filtros): Casas modulares expandibles, Plantas solares, Generadores conteinerizados, Celdas de media tensión conteinerizadas; todas con “Incluir en cotización”.
 - Tienda virtual (`#tienda`): oculta hasta que haya productos publicados; muestra imagen, ficha y PDF.
 - **Nunca se publican costos ni proveedores.**
 - Pie: ícono de Facebook conectado; JSON-LD con `sameAs` de Facebook.
@@ -155,3 +156,4 @@ usuario de página, actualizar el enlace del pie y `sameAs` en `index.html`.
 - 2026-11-21 — Agregada la sección 7b (Instagram: perfil, bio, plan de contenido).
 - 2026-11-21 — Conectado Instagram (`energia_use`): ícono del pie y `sameAs` en `index.html`.
 - 2026-11-21 — Creadas 5 portadas de historias destacadas de Instagram (`deploy/facebook/destacadas/`).
+- 2026-12-29 — Nueva sección pública «Otros productos relacionados» (4 productos) en `index.html`; el filtro del catálogo en `app.js` ahora solo afecta a `#productsGrid`.
