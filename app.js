@@ -187,6 +187,18 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  // Galería de la casa expandible (cambia la foto principal)
+  const hfMain = document.getElementById('hfMain');
+  document.querySelectorAll('.hf-thumb').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      if (!hfMain) return;
+      hfMain.src = btn.getAttribute('data-hf-img') || hfMain.src;
+      hfMain.alt = btn.getAttribute('data-hf-alt') || '';
+      document.querySelectorAll('.hf-thumb').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+    });
+  });
+
   // Escapa texto antes de insertarlo como HTML (evita inyección de código desde campos del formulario o nombres de producto)
   function escapeHtml(value) {
     return String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));

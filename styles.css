@@ -1959,3 +1959,22 @@ body.no-scroll { overflow: hidden; }
 @media (max-width: 720px) { .store-dialog { grid-template-columns: 1fr; } }
 
 .store-title, .store-desc, .store-specs-mini li, .store-specs th, .store-specs td { overflow-wrap: anywhere; }
+
+/* Casa expandible destacada */
+.house-feature { display: grid; grid-template-columns: 1.1fr 1fr; gap: 1.75rem; background: var(--bg-white); border: 1px solid var(--border-light); border-radius: var(--radius-md); padding: 1.25rem; box-shadow: var(--shadow-sm); margin-bottom: 1.5rem; }
+.hf-gallery img#hfMain { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; display: block; background: #f1f5f9; }
+.hf-thumbs { display: flex; gap: .6rem; margin-top: .6rem; }
+.hf-thumb { flex: 1; border: 2px solid var(--border-light); border-radius: 8px; background: var(--bg-white); padding: 0; cursor: pointer; overflow: hidden; font: inherit; }
+.hf-thumb img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.hf-thumb span { display: block; font-size: .72rem; padding: .25rem; color: var(--text-dark-700); }
+.hf-thumb.active { border-color: var(--electric-600); }
+.hf-title { font-size: 1.45rem; margin: .25rem 0 .15rem; color: var(--text-dark-900); }
+.hf-sub { color: var(--text-dark-500); margin: 0 0 .6rem; font-weight: 600; }
+.hf-specs { margin: .8rem 0; display: grid; gap: .35rem; }
+.hf-specs div { display: grid; grid-template-columns: 9.5rem 1fr; gap: .6rem; font-size: .88rem; border-bottom: 1px solid var(--border-light); padding-bottom: .3rem; }
+.hf-specs dt { color: var(--text-dark-500); }
+.hf-specs dd { margin: 0; color: var(--text-dark-900); }
+.hf-opt { font-size: .88rem; color: var(--text-dark-700); margin: .4rem 0 .9rem; }
+.hf-actions { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; }
+.hf-pdf { font-weight: 600; font-size: .9rem; color: var(--electric-600); text-decoration: underline; }
+@media (max-width: 860px) { .house-feature { grid-template-columns: 1fr; padding: 1rem; } .hf-specs div { grid-template-columns: 1fr; gap: 0; } }
